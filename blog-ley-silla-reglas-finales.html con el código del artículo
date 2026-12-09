@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- ═══════════════════════════════════════════════════════════════════
+  Artículo Ley Silla — reglas finales (seguimiento del artículo del 29 oct 2026)
+  Código interno: LC-BLO-20261206-LEYSILLA (NO va en el texto público)
+  Publicación prevista: miércoles 9 dic 2026, blog laboralclick.com.mx
+  Estado: BORRADOR para revisión de Domiciano, estreno, v1
+
+  IMÁGENES A SUBIR a images/ del sitio (prompts en prompts-imagenes.md):
+    ley-silla-reglas-finales-restaurante.jpg → images/ (hero, pieza 1)
+    ley-silla-pausa-sentada.jpg             → images/ (interna, pieza 2)
+
+  ADAPTACIÓN: pegar el bloque <main> dentro de la plantilla del sitio
+  (header/nav y footer son los del sitio; aquí van mínimos de referencia).
+  SNIPPET para blog.html, como PRIMERA card en <section class="blog-grid">:
+
+    <article class="blog-card">
+      <div class="blog-card-image">
+        <img src="images/ley-silla-reglas-finales-restaurante.jpg" alt="Equipo de restaurante con sillas con respaldo para su pausa sentada">
+      </div>
+      <div class="blog-card-content">
+        <span class="blog-category">🛡️ Seguridad Laboral</span>
+        <h2>Dueño de negocio: la Ley Silla ya tiene reglas finales. ¿Cómo vas a organizar los descansos de tu equipo antes del 3 de marzo?</h2>
+        <p>Las disposiciones publicadas el 3 de diciembre fijan el tope: máximo 2.5 horas continuas de pie y pausa sentada mínima de 10 minutos, desde el 3 de marzo de 2027. Tres meses para llegar con puestos y descansos ya organizados.</p>
+        <a href="blog-ley-silla-reglas-finales.html" class="leer-mas">Leer artículo completo →</a>
+      </div>
+    </article>
+
+  NOTA MULTA: no se publica cifra única; discrepancia 250–2,500 vs
+  250–5,000 UMA sin resolver al 6 dic 2026. El texto lo dice como pendiente.
+═══════════════════════════════════════════════════════════════════ -->
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dueño de negocio: la Ley Silla ya tiene reglas finales | Laboral Click</title>
+  <meta name="description" content="Las disposiciones finales de la Ley Silla, publicadas el 3 de diciembre de 2026, fijan máximo 2.5 horas continuas de pie y pausa sentada mínima de 10 minutos desde el 3 de marzo de 2027. Cómo organizar puestos y descansos sin improvisar.">
+  <link rel="stylesheet" href="global.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <style>
+    .blog-container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+    .blog-header h1 { color: #0f2a5e; font-size: 2.2rem; line-height: 1.3; margin-bottom: 20px; }
+    .blog-intro { font-size: 1.15rem; color: #4a5568; line-height: 1.7; margin-bottom: 20px; }
+    .blog-section { margin-bottom: 40px; }
+    .blog-section h2 { color: #0f2a5e; font-size: 1.6rem; margin-bottom: 20px; margin-top: 30px; }
+    .blog-section p { color: #4a5568; font-size: 1.05rem; line-height: 1.7; margin-bottom: 15px; }
+    .blog-section ol, .blog-section ul { color: #4a5568; font-size: 1.05rem; line-height: 1.7; margin-bottom: 20px; padding-left: 30px; }
+    .blog-section li { margin-bottom: 10px; }
+    .blog-image { width: 100%; height: auto; border-radius: 12px; margin: 25px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .image-caption { text-align: center; color: #6b7280; font-size: 0.9rem; font-style: italic; margin-top: -15px; margin-bottom: 25px; }
+    .fe-erratas { background: #fffbeb; border: 1px solid #f59e0b; border-left: 5px solid #f59e0b; border-radius: 8px; padding: 16px 18px; margin: 25px 0; color: #4a5568; font-size: 1rem; line-height: 1.7; }
+    .fe-erratas strong { color: #0f2a5e; }
+    .cta-box { background: linear-gradient(135deg, #0f2a5e 0%, #1e3a5f 100%); color: white; padding: 40px 30px; border-radius: 12px; text-align: center; margin: 40px 0; }
+    .cta-box h2 { color: white; font-size: 1.8rem; margin-bottom: 15px; }
+    .cta-box p { color: rgba(255,255,255,0.92); font-size: 1.1rem; line-height: 1.6; margin-bottom: 25px; }
+    .btn-dorado { display: inline-block; background: #c9a028; color: white; padding: 15px 30px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1rem; transition: all 0.3s; }
+    .btn-dorado:hover { background: #b89224; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(201,160,40,0.4); }
+    .nota-transparencia { background: #f3f4f6; border-radius: 8px; padding: 16px 18px; margin-top: 30px; font-size: 0.85rem; color: #6b7280; line-height: 1.6; }
+    .nota-transparencia strong { color: #0f2a5e; }
+    @media (max-width: 768px) {
+      .blog-header h1 { font-size: 1.6rem; }
+      .blog-section h2 { font-size: 1.3rem; }
+      .cta-box h2 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header/nav del sitio (plantilla laboralclick.com.mx) -->
+
+<main class="blog-container">
+  <div class="blog-header">
+    <h1>Dueño de negocio: la Ley Silla ya tiene reglas finales. ¿Cómo vas a organizar los descansos de tu equipo antes del 3 de marzo?</h1>
+    <p class="blog-intro">Si tu equipo trabaja de pie —meseros, cocina, caja, mostrador—, esta es la buena noticia: ya no tienes que adivinar cómo cumplir la Ley Silla. El 3 de diciembre de 2026 se publicaron en el Diario Oficial de la Federación las disposiciones finales que dicen, con números claros, cuánto tiempo puede estar de pie una persona, cuánto dura su pausa sentada y dónde deben estar las sillas.</p>
+    <p class="blog-intro">Esas reglas entran en vigor el <strong>3 de marzo de 2027</strong>. Eso te da diciembre, enero y febrero para llegar a marzo con los puestos y los descansos ya organizados, sin improvisar el día que llegue una inspección y sin correr a comprar sillas a la última hora. El beneficio es ese: tres meses de margen para acomodar turnos, espacios y reglamento con calma, en vez de resolverlo todo en una semana.</p>
+  </div>
+
+  <img class="blog-image" src="images/ley-silla-reglas-finales-restaurante.jpg" alt="Equipo de restaurante con sillas con respaldo para su pausa sentada">
+  <p class="image-caption">Sillas con respaldo en el área de trabajo: la pausa sentada se organiza, no se improvisa.</p>
+
+  <section class="blog-section">
+    <h2>Lo que dicen las reglas finales, en lenguaje de dueño</h2>
+    <ul>
+      <li><strong>Nadie puede estar de pie más de 2.5 horas seguidas.</strong> Ese es el tope continuo, y ojo: incluye las horas extra. Si alguien se queda tiempo extra, el reloj de las 2.5 horas no se reinicia por arte de magia; la pausa sentada tiene que caber también en ese tiempo.</li>
+      <li><strong>La pausa es sentada y dura mínimo 10 minutos.</strong> No es «apóyate un rato en el mostrador» ni «siéntate cuando puedas». Es una pausa programada, sentado, de por lo menos 10 minutos, antes de cumplir las 2.5 horas de pie.</li>
+      <li><strong>El tiempo de traslado no cuenta como pausa.</strong> Caminar de la cocina al área de descanso, o ir y volver de un punto a otro del negocio, no es descanso sentado. Los 10 minutos son sentado, no caminando hacia la silla.</li>
+      <li><strong>El descanso de la jornada puede cumplir, si cae a tiempo.</strong> El descanso que ya marca el artículo 63 de la Ley Federal del Trabajo puede contar como la pausa sentada cuando cae dentro del intervalo de las 2.5 horas y de verdad permite que la persona deje de estar de pie. Si tu descanso de comida llega a la cuarta hora, no cubre el primer tramo: necesitas una pausa antes.</li>
+      <li><strong>Las sillas van con respaldo, en el puesto o en un área cercana.</strong> Según la actividad, la silla puede estar en el propio puesto de trabajo o en un área cercana destinada al descanso. Lo que no cumple es la silla sin respaldo arrumbada en la bodega, lejos de donde la gente trabaja: si nadie puede usarla en su pausa de 10 minutos, para efectos prácticos no existe.</li>
+      <li><strong>Una silla ergonómica en el puesto puede evitar las pausas periódicas.</strong> Si el puesto permite alternar entre estar de pie y estar sentado —por ejemplo, una caja o un mostrador con silla ergonómica adecuada—, esa alternancia puede hacer innecesarias las pausas periódicas programadas. La clave es que alternar sea real durante la jornada, no una silla decorativa que nadie puede usar mientras atiende.</li>
+      <li><strong>No es solo la silla: hay que revisar el puesto completo.</strong> Las disposiciones piden revisar el puesto de trabajo, el espacio disponible, el piso, el calzado y las condiciones físicas de cada persona. Un piso duro, un calzado inadecuado o un espacio donde la silla no cabe son parte del problema que la norma quiere corregir, no detalles menores.</li>
+      <li><strong>Y todo eso queda por escrito.</strong> El reglamento interior y los programas del negocio —pausas, seguridad e higiene, capacitación— deben reflejar cómo se organizan los descansos. Ante una inspección, no basta decir «aquí sí se sientan»: lo que protege es poder mostrarlo organizado y registrado.</li>
+    </ul>
+  </section>
+
+  <section class="blog-section">
+    <h2>Un ejemplo rápido: restaurante en hora pico</h2>
+    <p>Piensa en un mesero que entra a las 12:00. A las 14:30 cumple 2.5 horas de pie: antes de esa hora necesita su pausa sentada de 10 minutos, o su descanso de comida si cae dentro de ese intervalo y lo saca de estar de pie. Si el restaurante programa los descansos de comida entre 15:00 y 16:00, ese descanso llega tarde para el primer tramo, y hace falta una pausa corta adicional a media jornada. No es un gasto grande: es mover horarios y tener dónde sentarse. Pero hay que moverlos antes de marzo, no el día de la inspección.</p>
+  </section>
+
+  <img class="blog-image" src="images/ley-silla-pausa-sentada.jpg" alt="Trabajadora en su pausa sentada en una silla con respaldo">
+  <p class="image-caption">La pausa es sentada, mínimo 10 minutos; el traslado no cuenta.</p>
+
+  <section class="blog-section">
+    <h2>¿Y la multa? Lo que sí sabemos y lo que está pendiente</h2>
+    <p>Aquí te hablamos con la misma claridad de siempre: al 6 de diciembre de 2026, las fuentes que citan la sanción por incumplir la Ley Silla no coinciden entre sí. Unas hablan de una multa de 250 a 2,500 UMA y otras de 250 a 5,000 UMA. Mientras esa discrepancia no se resuelva contra el texto oficial vigente, no te vamos a dar una cifra única como si fuera segura.</p>
+    <div class="fe-erratas">
+      <strong>Dato pendiente de verificar:</strong> el rango de la multa por incumplir la Ley Silla (250–2,500 UMA frente a 250–5,000 UMA según la fuente). Lo actualizaremos en este artículo cuando se confirme contra el texto oficial.
+    </div>
+    <p>Lo que sí es seguro es que <strong>hay multa</strong>, que se calcula por trabajador afectado y que llega junto con la obligación de corregir. Por eso el cálculo inteligente no es «cuánto me costaría la multa», sino llegar al 3 de marzo con los descansos ya organizados y no deberle nada a nadie.</p>
+  </section>
+
+  <section class="blog-section">
+    <h2>Qué hacer en diciembre, enero y febrero</h2>
+    <ul>
+      <li><strong>Diciembre: revisa.</strong> Lista los puestos donde la gente trabaja de pie y cuánto tiempo seguido pasa así cada quien, incluidas las horas extra. Revisa espacio, piso y calzado puesto por puesto.</li>
+      <li><strong>Enero: organiza.</strong> Define dónde van las sillas con respaldo —en el puesto o en área cercana—, qué puestos pueden alternar con silla ergonómica y cómo quedan las pausas de 10 minutos en cada turno, sin que el servicio se caiga.</li>
+      <li><strong>Febrero: déjalo por escrito.</strong> Actualiza el reglamento interior y los programas para que digan lo que ya haces en la práctica, y comunica los nuevos descansos a tu equipo antes de que la regla entre en vigor.</li>
+    </ul>
+    <p>Llegar así al 3 de marzo significa que la Ley Silla deja de ser una preocupación y se vuelve parte normal de tu operación: tu equipo descansa, tu servicio no se interrumpe y una inspección te encuentra con todo en orden.</p>
+  </section>
+
+  <div class="cta-box">
+    <h2>Mide tu riesgo hoy</h2>
+    <p>Dueño de negocio: el Semáforo Laboral te dice en 3 minutos qué tan expuesto está tu negocio: a multas, a inspecciones y a demandas de tus trabajadores. Pídelo gratis por WhatsApp: 311 186 6901. Sin enviar documentos, 100% confidencial, lo contestas tú mismo.</p>
+    <a href="https://wa.me/5213111866901" target="_blank" class="btn-dorado">Pedir el Semáforo Laboral (3 min)</a>
+  </div>
+
+  <div class="nota-transparencia">
+    <strong>Fuentes y nota de vigencia (consulta: 6 de diciembre de 2026).</strong>
+    Disposiciones finales de la Ley Silla publicadas en el Diario Oficial de la Federación el 3 de diciembre de 2026; vigencia a partir del 3 de marzo de 2027.
+    Ley Federal del Trabajo, artículo 63 (descanso durante la jornada).
+    Artículo anterior de este blog sobre la Ley Silla, publicado el 29 de octubre de 2026; este texto es su seguimiento con las reglas finales, no una repetición.
+    Multa: discrepancia entre fuentes (250–2,500 UMA frente a 250–5,000 UMA) sin resolver al 6 de diciembre de 2026; por eso no se publica una cifra única.
+    Información orientativa para dueños de negocio; no sustituye la revisión de tu caso concreto.
+  </div>
+</main>
+
+<!-- Footer del sitio (plantilla laboralclick.com.mx) -->
+
+</body>
+</html>
