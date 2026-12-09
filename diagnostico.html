@@ -31,7 +31,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .captura-email input{width:68%;padding:11px;border-radius:6px;border:1px solid #d1d5db;box-sizing:border-box;font-size:1rem}
 .captura-email button{width:30%;padding:11px;background:white;border:2px solid #0f2a5e;border-radius:6px;font-weight:800;cursor:pointer;font-size:1rem}
 .mensaje-exito{display:none;color:#166534;font-weight:700;margin-top:8px}
-#constancia-print{display:none}
+
 label{display:block;font-weight:700;color:#0f2a5e;margin-bottom:6px;font-size:.9rem}
 select{font-size:1rem}
 .privacy-box{background:#fef3c7;border:2px solid #c9a028;border-radius:10px;padding:20px;margin:20px 0}
@@ -54,12 +54,12 @@ select{font-size:1rem}
 
   /* Oculta TODO lo que no es constancia, INCLUIDO el botón flotante de menu.js */
   header,footer,.footer-lc,.semaforo-hero,
-  #seccion-inicio,#seccion-contexto,#seccion-cuestionario,#seccion-privacidad,#seccion-resultado,
+  #seccion-inicio,#seccion-contexto,#seccion-cuestionario,#seccion-privacidad,
   #whatsapp-widget,.whatsapp-float,[class*="whatsapp"],[id*="whatsapp"],
   #lcWhatsappFloat,#menuOverlay,.menu-overlay,.menu-toggle,.nav-links,#menu-container,
   a[style*="position:fixed"]{display:none!important}
 
-  #constancia-print{display:block!important;width:100%!important;font-family:Arial,Helvetica,sans-serif;color:#1f2937}
+  
   .cst-wrap{
     width:100%!important;max-width:100%!important;margin:0!important;
     padding:18mm 16mm 16mm 16mm;
@@ -166,53 +166,18 @@ select{font-size:1rem}
 <div style="background:#f3f4f6;border-radius:10px;padding:15px;margin:20px 0;text-align:center;"><span id="resultado-folio" style="font-weight:800;color:#0f2a5e"></span><br><span id="resultado-fecha" style="font-size:.8rem;color:#6b7280"></span></div>
 <div id="resultado-alerta" class="resultado-bloque" style="display:none"></div>
 <p id="resultado-explicacion"></p>
-<div class="resultado-area"><strong>Área que requiere mayor atención:</strong><div id="resultado-area" style="margin-top:5px;font-weight:900;color:#0f2a5e;"></div></div>
-<div style="margin-top:25px"><h3 style="color:#0f2a5e">Resumen de las respuestas proporcionadas</h3><div id="lista-respuestas"></div></div>
-<div style="background:#f8fafc;border:1px solid #d8dde6;border-radius:8px;padding:12px;margin-top:20px;font-size:.78rem;color:#4b5563;"><strong>Importante:</strong> Este Semáforo Laboral es una herramienta de orientación preventiva. El resultado no sustituye una revisión profesional de la situación laboral de tu empresa.</div>
-<div style="display:flex;flex-direction:column;gap:10px;margin-top:20px;">
-<button onclick="imprimirConstancia()" style="padding:14px;background:#0f2a5e;color:white;border:none;border-radius:8px;font-weight:800;cursor:pointer;">DESCARGAR / IMPRIMIR MI CONSTANCIA</button>
-<a id="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="padding:14px;background:#c9a028;color:#10254d;border-radius:8px;font-weight:800;text-align:center;text-decoration:none;">QUIERO REVISAR MI RESULTADO CON LABORAL CLICK</a>
+<div class="resultado-area"><strong>Área que requiere mayor atención:</strong><div id="resultado-area" style="margin-top:5px;font-weight:900;color:#0f2a5e;"></div><div id="resultado-focos" style="margin-top:12px;color:#374151;line-height:1.5"></div></div>
+<div style="background:#10254d;border-radius:12px;padding:22px;margin-top:25px;color:white;text-align:left">
+<div style="font-size:1.25rem;font-weight:900;line-height:1.3">Tu resultado ya te dijo dónde está el foco. Ahora revisemos qué significa para tu negocio.</div>
+<p style="color:#e8eef7;line-height:1.55;margin:14px 0">En una llamada breve de 15 minutos revisamos contigo tu folio, el área que salió más expuesta y qué te falta tener en orden para trabajar tranquilo ante una inspección, una multa o una demanda. Sin documentos, sin compromiso y 100% confidencial.</p>
+<p style="color:#f2c94c;font-weight:800;line-height:1.45;margin:0 0 18px">No tienes que resolverlo solo ni adivinar qué sigue: nosotros te decimos qué falta y, si quieres, te lo dejamos activado.</p>
+<a id="btn-whatsapp" target="_blank" rel="noopener noreferrer" style="display:block;padding:16px;background:#c9a028;color:#10254d;border-radius:8px;font-weight:900;text-align:center;text-decoration:none;font-size:1.05rem">RECIBIR MI INFORME BREVE POR WHATSAPP</a>
+<div style="text-align:center;color:#dbe4f0;font-size:.85rem;margin-top:10px">Tu folio ya va incluido. Te mandamos tu informe breve por ese medio y tú decides si seguimos.</div>
+<div style="text-align:center;margin-top:18px"><div style="color:#e8eef7;font-size:.9rem;margin-bottom:10px">¿Estás en computadora y no tienes WhatsApp abierto? Escanea este código con tu celular y se abre el mensaje listo para enviar.</div><div id="qr-whatsapp" style="display:inline-block;background:white;padding:10px;border-radius:8px"></div></div>
 </div>
-<div class="captura-email">
-<div style="font-weight:800;color:#0f2a5e;margin-bottom:5px;">¿Quieres conservar tu resultado?</div>
-<p style="font-size:.85rem;color:#6b7280;margin-top:5px;">Déjanos tu correo y te enviaremos tu resultado completo por ese medio.</p>
-<input type="email" id="input-email-resultado" placeholder="Tu correo electrónico" autocomplete="email">
-<button onclick="guardarEmailYNotificar()">ENVIAR</button>
-<p id="msg-email" class="mensaje-exito"></p>
+<div style="background:#f8fafc;border:1px solid #d8dde6;border-radius:8px;padding:12px;margin-top:20px;font-size:.78rem;color:#4b5563;"><strong>Importante:</strong> Este Semáforo Laboral es una herramienta de orientación preventiva. El resultado no sustituye una revisión profesional de la situación laboral de tu empresa.</div>
 </div>
 </div></div>
-</div>
-<div id="constancia-print">
-<div class="cst-wrap">
-<div class="cst-header">
-<div><div class="cst-brand">LABORAL CLICK</div><div class="cst-tag">Asesoría Legal sin Enredos</div></div>
-<div class="cst-doctitle">CONSTANCIA DE<br>SEMÁFORO LABORAL</div>
-</div>
-<div class="cst-meta">
-<div class="cst-meta-item"><span class="cst-label">Folio</span><span class="cst-value" id="constancia-folio-numero"></span></div>
-<div class="cst-meta-item"><span class="cst-label">Fecha de emisión</span><span class="cst-value" id="constancia-fecha"></span></div>
-<div class="cst-meta-item"><span class="cst-label">Resultado</span><span class="cst-value" id="constancia-nivel"></span></div>
-</div>
-<div class="cst-body">
-<div class="cst-main">
-<div class="cst-sec"><div class="cst-sec-title">Área que requiere mayor atención</div><p id="constancia-area"></p></div>
-<div class="cst-sec"><div class="cst-sec-title">Resultado del diagnóstico</div><p id="constancia-explicacion"></p></div>
-<div class="cst-sec"><div class="cst-sec-title">Recomendación</div><p id="constancia-recomendacion"></p></div>
-</div>
-<div class="cst-side">
-<div class="cst-side-title">Validación digital</div>
-<div id="qr-code"></div>
-<div class="cst-url" id="constancia-url"></div>
-<div class="cst-hash">Hash: <span id="constancia-hash"></span></div>
-</div>
-</div>
-<div class="cst-sec cst-sec-respuestas"><div class="cst-sec-title">Resumen de respuestas proporcionadas</div><div id="constancia-respuestas" class="cst-respuestas"></div><div id="constancia-respuestas-p2" class="cst-respuestas" style="margin-top:8px"></div></div><div id="cst-break" class="cst-page-break"></div>
-<div class="cst-firmas">
-<div class="cst-firma"><div class="cst-linea"></div>Laboral Click<br><span class="cst-firma-sub">Asesor responsable</span></div>
-<div class="cst-firma"><div class="cst-linea"></div>Validación Digital<br><span class="cst-firma-sub">Sello de integridad</span></div>
-</div>
-<div class="cst-note">Documento generado a partir del diagnóstico realizado en la plataforma de Laboral Click. Su autenticidad puede verificarse mediante el hash y el código QR indicados.</div>
-</div>
 </div>
 <footer class="footer-lc">
   <div class="footer-content">
@@ -259,64 +224,9 @@ function procesarYMostrarResultado(){var checkbox=document.getElementById('acept
 function generarFolio(){return'LC-'+new Date().getFullYear()+'-'+Math.random().toString(36).substring(2,7).toUpperCase()}
 function formatearFecha(f){return new Intl.DateTimeFormat('es-MX',{dateStyle:'long',timeStyle:'short'}).format(f)}
 function calcularResultado(){var obt=0,max=0,area={};estado.preguntasActivas.forEach(function(p){var ri=estado.respuestas[p.id];if(ri===undefined)return;var op=p.opciones[ri];if(!op||op.puntos==='NO_APLICA')return;obt+=op.puntos;var v=p.opciones.filter(function(o){return o.puntos!=='NO_APLICA'});if(v.length===0)return;var mx=Math.max.apply(null,v.map(function(o){return o.puntos}));max+=mx;if(!area[p.area])area[p.area]={puntos:0,maximo:0};area[p.area].puntos+=op.puntos;area[p.area].maximo+=mx});var perc=max>0?(obt/max)*100:0;var nivel=perc<=25?'BAJO':perc<=50?'MEDIO':'ALTO';var prio=false,areaP=null;if(estado.respuestas.R01!==undefined){var o1=moduloRestaurantes[0].opciones[estado.respuestas.R01];if(o1&&o1.critico){prio=true;areaP='Propinas'}}if(!areaP&&estado.respuestas.R02!==undefined){var o2=moduloRestaurantes[1].opciones[estado.respuestas.R02];if(o2&&o2.critico){prio=true;areaP='Propinas/salario'}}if(prio)nivel='ALTO';var areaPrin='';if(prio&&areaP){areaPrin=areaP}else{var me=-1,mp=-1;Object.keys(area).forEach(function(a){var d=area[a];d.porcentaje=d.maximo>0?(d.puntos/d.maximo)*100:0;if(d.porcentaje>me||(d.porcentaje===me&&d.puntos>mp)){me=d.porcentaje;mp=d.puntos;areaPrin=a}});if(!areaPrin)areaPrin=Object.keys(area)[0]||'General'}var res={nivelGeneral:nivel,areaPrincipal:areaPrin,porcentajeGeneral:perc,tieneSituacionPrioritaria:prio};var txtE,txtR;if(nivel==='BAJO'){txtE='No aparecen señales importantes de exposición.';txtR='Mantener el orden requiere prevención periódica.'}else if(nivel==='MEDIO'){txtE='Se identifican algunos aspectos que conviene revisar.';txtR='Conviene atender el área prioritaria antes de que se convierta en una contingencia.'}else{txtE=prio?'Se identificó una situación que requiere atención prioritaria.':'Se identifican varias señales que conviene atender.';txtR='Se recomienda una revisión detallada del área identificada y de la documentación relacionada.'}res.explicacion=txtE+' Área: '+areaPrin+'.';res.recomendacion=txtR;estado.folio=generarFolio();estado.fechaDiagnostico=new Date();estado.resultadoFinal=res;var hb=btoa(unescape(encodeURIComponent(JSON.stringify(estado.respuestas)))).substring(0,16);try{localStorage.setItem('lc_ultimo_semaforo',JSON.stringify({folio:estado.folio,fecha:estado.fechaDiagnostico.toISOString(),nivel:res.nivelGeneral,area:res.areaPrincipal,porcentaje:Math.round(perc),respuestasRaw:estado.respuestas,preguntasActivas:estado.preguntasActivas,resultadoCompleto:res,hash:hb}))}catch(e){}enviarAGoogleSheet({folio:estado.folio,fecha:estado.fechaDiagnostico.toISOString(),nivel:res.nivelGeneral,area:res.areaPrincipal,tipo:estado.respuestas.C01,trabajadores:estado.respuestas.C02,porcentaje:Math.round(perc),explicacion:res.explicacion,fuente:estado.respuestas.C07||'',email:'',respuestas:JSON.stringify(estado.respuestas)});mostrarResultado()}
-function mostrarResultado(){var res=estado.resultadoFinal;if(!res)return;document.getElementById('seccion-privacidad').classList.remove('activa');document.getElementById('seccion-resultado').classList.add('activa');var badge=document.getElementById('nivel-badge');if(res.nivelGeneral==='ALTO'){badge.textContent='🔴 RIESGO ALTO';badge.style.background='#fee2e2';badge.style.color='#991b1b'}else if(res.nivelGeneral==='MEDIO'){badge.textContent='🟡 RIESGO MEDIO';badge.style.background='#fef3c7';badge.style.color='#92400e'}else{badge.textContent='🟢 RIESGO BAJO';badge.style.background='#dcfce7';badge.style.color='#166534'}document.getElementById('resultado-folio').textContent='FOLIO DEL DIAGNÓSTICO: '+estado.folio;document.getElementById('resultado-fecha').textContent=formatearFecha(estado.fechaDiagnostico);document.getElementById('resultado-explicacion').textContent=res.explicacion;document.getElementById('resultado-area').textContent=res.areaPrincipal;var alerta=document.getElementById('resultado-alerta');if(res.tieneSituacionPrioritaria){alerta.style.display='block';alerta.style.background='#fff1f2';alerta.style.borderLeft='5px solid #dc2626';alerta.innerHTML='<strong>⚠ Situación prioritaria detectada</strong><br><span style="font-size:.85rem">El diagnóstico identifica una situación que merece atención prioritaria.</span>'}else{alerta.style.display='none'}var lista=document.getElementById('lista-respuestas');lista.innerHTML='';estado.preguntasActivas.forEach(function(p){var ri=estado.respuestas[p.id];if(ri===undefined)return;var op=p.opciones[ri];if(!op)return;var item=document.createElement('div');item.className='respuesta-item';item.innerHTML='<div class="respuesta-id">'+escapeHtml(p.id)+'</div><div class="respuesta-area">'+escapeHtml(p.area)+'</div><div class="respuesta-texto">'+escapeHtml(op.texto)+'</div>';lista.appendChild(item)});prepararWhatsApp();prepararConstancia();window.scrollTo({top:0,behavior:'smooth'})}
+function mostrarResultado(){var res=estado.resultadoFinal;if(!res)return;document.getElementById('seccion-privacidad').classList.remove('activa');document.getElementById('seccion-resultado').classList.add('activa');var badge=document.getElementById('nivel-badge');if(res.nivelGeneral==='ALTO'){badge.textContent='🔴 RIESGO ALTO';badge.style.background='#fee2e2';badge.style.color='#991b1b'}else if(res.nivelGeneral==='MEDIO'){badge.textContent='🟡 RIESGO MEDIO';badge.style.background='#fef3c7';badge.style.color='#92400e'}else{badge.textContent='🟢 RIESGO BAJO';badge.style.background='#dcfce7';badge.style.color='#166534'}document.getElementById('resultado-folio').textContent='FOLIO DEL DIAGNÓSTICO: '+estado.folio;document.getElementById('resultado-fecha').textContent=formatearFecha(estado.fechaDiagnostico);document.getElementById('resultado-explicacion').textContent=res.explicacion;document.getElementById('resultado-area').textContent=res.areaPrincipal;var alerta=document.getElementById('resultado-alerta');if(res.tieneSituacionPrioritaria){alerta.style.display='block';alerta.style.background='#fff1f2';alerta.style.borderLeft='5px solid #dc2626';alerta.innerHTML='<strong>⚠ Situación prioritaria detectada</strong><br><span style="font-size:.85rem">El diagnóstico identifica una situación que merece atención prioritaria.</span>'}else{alerta.style.display='none'}var senales=[];estado.preguntasActivas.forEach(function(q){var ri=estado.respuestas[q.id];if(ri===undefined)return;var op=q.opciones[ri];if(!op||op.puntos==='NO_APLICA'||op.puntos===0)return;senales.push({area:q.area,texto:op.texto,puntos:op.puntos})});senales.sort(function(a,b){return b.puntos-a.puntos});var top=senales.slice(0,3);var fd=document.getElementById('resultado-focos');if(fd){fd.innerHTML=top.length?'<strong>Por esto salió tu resultado. Estas fueron tus señales más fuertes:</strong>'+top.map(function(x){return '<div style="margin-top:8px">• <strong>'+escapeHtml(x.area)+':</strong> '+escapeHtml(x.texto)+'</div>'}).join('')+'<div style="margin-top:10px;font-size:.85rem;color:#6b7280">Tu nivel sale de tus propias respuestas, no de una multa ni de una inspección. El detalle completo de qué te falta lo revisamos contigo con tu folio.</div>':'Sin señales importantes en tus respuestas.'}prepararWhatsApp();window.scrollTo({top:0,behavior:'smooth'})}
 function escapeHtml(t){var d=document.createElement('div');d.textContent=t==null?'':String(t);return d.innerHTML}
-function prepararWhatsApp(){var m='Hola, realicé el Semáforo Laboral en su sitio web.%0A%0AFolio: '+estado.folio+'%0AResultado: '+estado.resultadoFinal.nivelGeneral+'%0AÁrea principal: '+estado.resultadoFinal.areaPrincipal+'%0A%0AMe gustaría revisar mi resultado.';document.getElementById('btn-whatsapp').href='https://wa.me/5213111866901?text='+m}
-function prepararConstancia(){
-  var res=estado.resultadoFinal;
-  document.getElementById('constancia-nivel').textContent=res.nivelGeneral;
-  document.getElementById('constancia-folio-numero').textContent=estado.folio;
-  document.getElementById('constancia-fecha').textContent=formatearFecha(estado.fechaDiagnostico);
-  document.getElementById('constancia-area').textContent=res.areaPrincipal;
-  document.getElementById('constancia-explicacion').textContent=res.explicacion;
-  document.getElementById('constancia-recomendacion').textContent=res.recomendacion;
-  
-  var cont=document.getElementById('constancia-respuestas');
-  var cont2=document.getElementById('constancia-respuestas-p2');
-  var breakEl=document.getElementById('cst-break');
-  cont.innerHTML='';
-  if(cont2) cont2.innerHTML='';
-  var wrap=document.querySelector('.cst-wrap');
-  var total=estado.preguntasActivas.filter(function(p){return estado.respuestas[p.id]!==undefined}).length;
-  
-  if(total>16){
-    wrap.classList.add('multi');
-    if(breakEl) breakEl.style.display='block';
-  } else {
-    wrap.classList.remove('multi');
-    if(breakEl) breakEl.style.display='none';
-  }
-
-  var items=[];
-  estado.preguntasActivas.forEach(function(p){
-    var ri=estado.respuestas[p.id];
-    if(ri===undefined)return;
-    var op=p.opciones[ri];
-    if(!op)return;
-    var div=document.createElement('div');
-    div.className='cst-resp-item';
-    div.textContent=p.id+' · '+p.area+': '+op.texto;
-    items.push(div);
-  });
-
-  if(total>16){
-    var mitad=Math.ceil(items.length/2);
-    items.forEach(function(el,idx){
-      if(idx<mitad) cont.appendChild(el);
-      else cont2.appendChild(el);
-    });
-  } else {
-    items.forEach(function(el){cont.appendChild(el);});
-  }
-
-  document.getElementById('constancia-hash').textContent=btoa(unescape(encodeURIComponent(JSON.stringify(estado.respuestas)))).substring(0,16);
-  document.getElementById('constancia-url').textContent=window.location.href;
-  var qr=document.getElementById('qr-code');
-  qr.innerHTML='';
-  if(typeof QRCode!=='undefined'){new QRCode(qr,{text:window.location.href,width:100,height:100})}
-}
-function imprimirConstancia(){prepararConstancia();window.print()}
-function guardarEmailYNotificar(){var input=document.getElementById('input-email-resultado');var email=input.value.trim();var msg=document.getElementById('msg-email');if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.style.display='block';msg.style.color='#991b1b';msg.textContent='Por favor, introduce un correo válido.';return}enviarAGoogleSheet({accion:'captura_email',folio:estado.folio,fecha:estado.fechaDiagnostico?estado.fechaDiagnostico.toISOString():new Date().toISOString(),nivel:estado.resultadoFinal?estado.resultadoFinal.nivelGeneral:'',area:estado.resultadoFinal?estado.resultadoFinal.areaPrincipal:'',tipo:estado.respuestas.C01||'',trabajadores:estado.respuestas.C02||'',porcentaje:estado.resultadoFinal?Math.round(estado.resultadoFinal.porcentajeGeneral):'',fuente:estado.respuestas.C07||'',email:email,explicacion:estado.resultadoFinal?estado.resultadoFinal.explicacion:'',recomendacion:estado.resultadoFinal?estado.resultadoFinal.recomendacion:'',respuestas:'{}'});msg.style.display='block';msg.style.color='#166534';msg.textContent='Listo. Tu resultado quedó registrado y lo enviaremos a '+email+' en unos minutos.';input.value=''}
+function prepararWhatsApp(){var m='Hola, realicé el Semáforo Laboral en su sitio web.%0A%0AFolio: '+estado.folio+'%0AResultado: '+estado.resultadoFinal.nivelGeneral+'%0AÁrea principal: '+estado.resultadoFinal.areaPrincipal+'%0A%0AQuiero recibir mi informe breve y revisar qué significa para mi negocio.';var u='https://wa.me/5213111866901?text='+m;document.getElementById('btn-whatsapp').href=u;var qr=document.getElementById('qr-whatsapp');if(qr&&typeof QRCode!=='undefined'){qr.innerHTML='';new QRCode(qr,{text:u,width:150,height:150})}}
 </script>
 <script src="menu.js"></script>
 </body>
